@@ -2,11 +2,14 @@ import java.util.Scanner;
 class hello {
     public static void main(String[] args) {
     Scanner scan = new Scanner(System.in);
-    int a[][] = new int[3][5];
+    int a[][] = new int[3][];
     System.out.print("The Array Elements Are: ");
-       for(int i=0; i<=2; i++)
+    a[0] = new int[4];
+    a[1] = new int[2];
+    a[2] = new int[5];
+       for(int i=0; i<=a.length-1; i++)
        {
-        for(int j=0; j<=4; j++)
+        for(int j=0; j<=a[i].length; j++)
         {
             a[i][j] = scan.nextInt();
         }
